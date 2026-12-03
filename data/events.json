@@ -1452,6 +1452,18 @@
   "url": "https://constructoruniversity.sharepoint.com/sites/StudentClubs/e46bda39-a9db-4e5a-87ac-09b109152d18/_layouts/15/Event.aspx?ListGuid=fba3944d-be0f-4aa3-a5c8-9ab2570e8ce0&ItemId=9"
  },
  {
+  "site": "Constructor University IT",
+  "title": "System update - Datev, HS, S-FIRM and ELO temporarily unavailable",
+  "start": "2026-12-07T00:00:00Z",
+  "end": "2026-12-08T23:59:00Z",
+  "location": "",
+  "category": "",
+  "allday": false,
+  "id": "4f4f86b6-c94c-4901-a83b-65ada46343ab",
+  "description": "Due to an update to our IT infrastructure, the Datev application will be unavailable on December 7 and 8, 2026.\nOn December 8, 2026, the S-FIRM, Hamburger Software, and ELO applications will also be unavailable.",
+  "url": "https://constructoruniversity.sharepoint.com/sites/ConstructorUniversityIT/_layouts/15/Event.aspx?ListGuid=9b5269dd-b02d-45ee-b6c8-e69567093bbc&ItemId=1"
+ },
+ {
   "site": "telc at CU",
   "title": "telc B1 Exam Training I",
   "start": "2026-12-08T09:00:00Z",
